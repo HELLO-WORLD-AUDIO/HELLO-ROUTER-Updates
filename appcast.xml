@@ -6,6 +6,15 @@
     <description>Signed updates for HELLO ROUTER</description>
     <language>en</language>
     <item>
+      <title>0.1.4</title>
+      <pubDate>Mon, 30 Nov 2026 12:38:36 GMT</pubDate>
+      <sparkle:version>0.1.4</sparkle:version>
+      <sparkle:shortVersionString>0.1.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown">- The output level meters no longer draw guide lines across the empty space between bars. The -12 dB and -3 dB marks now sit only beside each bar.</description>
+      <enclosure url="https://github.com/HELLO-WORLD-AUDIO/HELLO-ROUTER-Updates/releases/download/v0.1.4/HELLO_ROUTER_v0.1.4.pkg" length="6237843" type="application/octet-stream" sparkle:edSignature="F4A/qUnz0ycSbZPU6gQEX6X2+Rz3I83O/8nKJYcHO7DOVG6uWNfCvb8NZR0HEeS2ejpP8xcOA9rjs1dNZYciBQ==" />
+    </item>
+    <item>
       <title>0.1.3</title>
       <pubDate>Mon, 30 Nov 2026 12:15:42 GMT</pubDate>
       <sparkle:version>0.1.3</sparkle:version>
