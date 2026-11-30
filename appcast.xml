@@ -6,6 +6,17 @@
     <description>Signed updates for HELLO ROUTER</description>
     <language>en</language>
     <item>
+      <title>0.1.2</title>
+      <pubDate>Mon, 30 Nov 2026 04:52:21 GMT</pubDate>
+      <sparkle:version>0.1.2</sparkle:version>
+      <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown">- Monitor Setup now scrolls when the window is small, so the speaker table no longer disappears. Making the window larger no longer spreads out the bass management rows.
+- While HELLO ROUTER is starting (for example right after an update), the window shows "Loading routing…" instead of the empty first-run screen. Your routing is kept.
+- Updates that do not change the audio driver no longer restart Core Audio.</description>
+      <enclosure url="https://github.com/HELLO-WORLD-AUDIO/HELLO-ROUTER-Updates/releases/download/v0.1.2/HELLO_ROUTER_v0.1.2.pkg" length="6164138" type="application/octet-stream" sparkle:edSignature="dlupkqJlU1ausMf0jjniQtHBx8Q5yIItBQ9NeeMhuEA6ZC9GQ3DDJpoW7vIYYGqFgBdBFAXGyxHwv7yc5C0jCg==" />
+    </item>
+    <item>
       <title>0.1.1</title>
       <pubDate>Mon, 30 Nov 2026 04:39:46 GMT</pubDate>
       <sparkle:version>0.1.1</sparkle:version>
