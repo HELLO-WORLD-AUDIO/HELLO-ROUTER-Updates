@@ -6,6 +6,19 @@
     <description>Signed updates for HELLO ROUTER</description>
     <language>en</language>
     <item>
+      <title>0.1.3</title>
+      <pubDate>Mon, 30 Nov 2026 12:15:42 GMT</pubDate>
+      <sparkle:version>0.1.3</sparkle:version>
+      <sparkle:shortVersionString>0.1.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown">- Fixes a crash that could happen when an app changed its output while it was being captured.
+- After Core Audio restarts (for example when a driver is installed), sound comes back much sooner and without crackling. HELLO ROUTER fades out, waits for the devices to return, and rebuilds once.
+- Dragging a gain or the monitor level no longer jumps back to an earlier value before settling.
+- Routes whose channels are missing are kept and shown in a notice, instead of stopping the whole routing.
+- Several stability fixes in the audio driver and the speaker correction.</description>
+      <enclosure url="https://github.com/HELLO-WORLD-AUDIO/HELLO-ROUTER-Updates/releases/download/v0.1.3/HELLO_ROUTER_v0.1.3.pkg" length="6237666" type="application/octet-stream" sparkle:edSignature="UwWwth90i7Hp2HC1Fp1lCioWmxTbmlRJMSIE7SDdmWBPM9UJ+EV6Q/eDEccxusG6zomCyHQj2Roa/2Fn3xDuDg==" />
+    </item>
+    <item>
       <title>0.1.2</title>
       <pubDate>Mon, 30 Nov 2026 04:52:21 GMT</pubDate>
       <sparkle:version>0.1.2</sparkle:version>
