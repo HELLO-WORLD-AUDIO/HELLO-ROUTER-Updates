@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>HELLO ROUTER Updates</title>
+    <link>https://github.com/HELLO-WORLD-AUDIO/HELLO-ROUTER-Updates/releases</link>
+    <description>Signed updates for HELLO ROUTER</description>
+    <language>en</language>
+  </channel>
+</rss>
