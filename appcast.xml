@@ -5,5 +5,20 @@
     <link>https://github.com/HELLO-WORLD-AUDIO/HELLO-ROUTER-Updates/releases</link>
     <description>Signed updates for HELLO ROUTER</description>
     <language>en</language>
+    <item>
+      <title>0.1.1</title>
+      <pubDate>Mon, 30 Nov 2026 04:39:46 GMT</pubDate>
+      <sparkle:version>0.1.1</sparkle:version>
+      <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.2</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown">- HELLO ROUTER virtual devices now show the HELLO ROUTER icon in Audio MIDI Setup.
+- Check for Updates… is available in the app menu and the menu bar.
+- When an app you capture also plays straight into the same bus, HELLO ROUTER warns only when the sound is actually doubled.
+- When a captured app plays to a device other than the default output, HELLO ROUTER tells you which device's row to route from.
+- An empty matrix no longer shows stray lines over the welcome message.
+
+This update includes the audio driver. Installing it asks for an administrator password and restarts Core Audio, so all sound stops for a few seconds.</description>
+      <enclosure url="https://github.com/HELLO-WORLD-AUDIO/HELLO-ROUTER-Updates/releases/download/v0.1.1/HELLO_ROUTER_v0.1.1.pkg" length="6138920" type="application/octet-stream" sparkle:edSignature="7sAKxCT4bv3pOJ2TDFj+r07fCsUJ/3ylcbtD+Ff+koBWqMekbtmlXLGJIIWyN+01fT6oyway1jkAT8E+mqs8DA==" />
+    </item>
   </channel>
 </rss>
